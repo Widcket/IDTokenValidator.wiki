@@ -18,7 +18,7 @@ github "Widcket/IDTokenValidator" ~> 0.1.0
 
 Then, run `carthage bootstrap`.
 
-> For more information on how to use Carthage, head over to [their documentation](https://github.com/Carthage/Carthage#if-youre-building-for-ios-tvos-or-watchos).
+> For more information on how to use **Carthage**, head over to [their documentation](https://github.com/Carthage/Carthage#if-youre-building-for-ios-tvos-or-watchos).
 
 ## Add the validation
 
