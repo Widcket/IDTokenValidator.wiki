@@ -22,13 +22,13 @@ Then, run `carthage bootstrap`.
 
 ## Add the validation
 
-First, import the framework in the file where you're perfoming the authentication with the **Auth0 SDK**:
+First, import the framework in the file where you're performing the authentication with the **Auth0 SDK**:
 
 ```swift
 import IDTokenValidator
 ```
 
-Then, in the sucess callback add the following lines:
+Then, in the success case add the following lines:
 
 ```Swift
 if IDTokenValidator.validate(credentials.idToken) {
